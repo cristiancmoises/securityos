@@ -46,7 +46,7 @@
   "resolutions": {
     "styled-components": "^5",
     "cross-spawn": "^7.0.6",
-    "ws": "^8.21.3",
+    "ws": "^8.23.0",
     "micromatch": "^4.0.8",
     "yaml": "^2.8.3",
     "js-yaml": "^4.3.2",
@@ -102,7 +102,7 @@
     "styled-components": "^5.3.8",
     "utif": "https://github.com/photopea/UTIF.js#588351078202eebccdb3ba996f5b98c640e4265a",
     "wasi-js": "^1.7.3",
-    "ws": "^8.21.3",
+    "ws": "^8.23.0",
     "yarn": "^1.22.22"
   },
   "devDependencies": {
